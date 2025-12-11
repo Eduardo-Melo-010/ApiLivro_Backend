@@ -1,0 +1,39 @@
+{
+  "name": "livro_backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ts-node-dev src/index.ts",
+    "start": "node dist/index.js",
+    "build": "rimraf .dist && tsc"
+  },
+  "keywords": [
+    "Livro",
+    "Backend",
+    "NodeJS",
+    "Express",
+    "TypeORM",
+    "Api Rest"
+  ],
+  "author": "Eduardo Melo",
+  "license": "ISC",
+  "description": "Projeto desenvolvido para o livro Desenvolvimento de APIs REST com NodeJS, Express e TypeORM",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "mysql2": "^3.15.3",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^0.3.28"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.2",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
